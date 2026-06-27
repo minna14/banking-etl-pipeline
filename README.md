@@ -1,6 +1,6 @@
 # Banking ETL Pipeline with SQL Analytics
 
-An automated end-to-end ETL pipeline that pulls CSV transaction data from AWS S3, cleans it with pandas, loads 10,000+ records into PostgreSQL, and runs 15 SQL queries for analytics and reporting.
+An automated etl pipeline that pulls CSV transaction data from AWS S3, cleans it with pandas, loads 7,000+ records into PostgreSQL, and runs 15 SQL queries for analytics and reporting.
 
 Ran for **3 months with zero manual reruns**. Cut report turnaround from hours to **under 2 minutes**.
 
